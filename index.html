@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Second Anniversary!</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Caveat:wght@400;700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+
+  <!-- Link to your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- slides container -->
+  <div class="slides" id="slides">
+    <div class="slides-inner" id="slidesInner">
+
+      <!-- SLIDE 1 -->
+      <section class="slide" aria-label="Calendar slide">
+        <div class="card" role="region" aria-labelledby="calTitle">
+          <div id="calTitle" class="month-title">NOVEMBER 2023</div>
+
+          <div class="calendar" role="table" aria-label="November 2023 calendar">
+            <div class="weekday">S</div><div class="weekday">M</div><div class="weekday">T</div>
+            <div class="weekday">W</div><div class="weekday">T</div><div class="weekday">F</div><div class="weekday">S</div>
+
+            <!-- Empty slots (Nov 1 is Wednesday) -->
+            <div class="day disabled"></div><div class="day disabled"></div><div class="day disabled"></div>
+
+            <!-- Days -->
+            <div class="day"><span class="num">1</span></div>
+            <div class="day"><span class="num">2</span></div>
+            <div class="day"><span class="num">3</span></div>
+            <div class="day"><span class="num">4</span></div>
+
+            <!-- Heart button -->
+            <div class="day">
+              <span class="num">5</span>
+              <button class="heart-btn" id="heartTo2" title="Open surprise" aria-label="Open surprise">❤</button>
+            </div>
+
+            <!-- Rest of November -->
+            <div class="day"><span class="num">6</span></div>
+            <div class="day"><span class="num">7</span></div>
+            <div class="day"><span class="num">8</span></div>
+            <div class="day"><span class="num">9</span></div>
+            <div class="day"><span class="num">10</span></div>
+            <div class="day"><span class="num">11</span></div>
+            <div class="day"><span class="num">12</span></div>
+            <div class="day"><span class="num">13</span></div>
+            <div class="day"><span class="num">14</span></div>
+            <div class="day"><span class="num">15</span></div>
+            <div class="day"><span class="num">16</span></div>
+            <div class="day"><span class="num">17</span></div>
+            <div class="day"><span class="num">18</span></div>
+            <div class="day"><span class="num">19</span></div>
+            <div class="day"><span class="num">20</span></div>
+            <div class="day"><span class="num">21</span></div>
+            <div class="day"><span class="num">22</span></div>
+            <div class="day"><span class="num">23</span></div>
+            <div class="day"><span class="num">24</span></div>
+            <div class="day"><span class="num">25</span></div>
+            <div class="day"><span class="num">26</span></div>
+            <div class="day"><span class="num">27</span></div>
+            <div class="day"><span class="num">28</span></div>
+            <div class="day"><span class="num">29</span></div>
+            <div class="day"><span class="num">30</span></div>
+          </div>
+          <div class="note">A day I will never forget ♥</div>
+        </div>
+      </section>
+
+      <!-- SLIDE 2 -->
+      <section class="slide" aria-label="Reasons slide">
+        <div class="card">
+          <div class="reasons-title">REASONS WHY I LOVE YOU</div>
+          <div class="reasons-grid">
+            <ul>
+              <li>YOU'RE FUNNY</li>
+              <li>YOU'RE SMART</li>
+              <li>YOU'RE CARING</li>
+            </ul>
+            <ul>
+              <li>YOU'RE LOVING</li>
+              <li>YOU KNOW HOW TO MAKE ME SMILE EVEN WITHOUT TRYING </li>
+              <li>YOU'RE CONSIDERATE</li>
+            </ul>
+            <ul>
+              <li>YOU'RE PASSIONATE</li>
+              <li>YOU'RE RESPECTFUL</li>
+              <li>YOU ENTERTAIN MY SILLINESS</li>
+            </ul>
+             <ul>
+              <li>HOW STRONG YOU ARE</li>
+              <li>YOU'RE SMILE</li>
+              <li>YOU'RE KISSES</li>
+            </ul>
+             <ul>
+              <li>YOU'RE A GOOD LISTNER</li>
+              <li>YOU'RE INFECTIOUS LAUGH</li>
+              <li>HOW U GENUINLY LAUGH AT MY JOKES EVEN THOU U SWEAR IM NOT FUNNY</li>
+            </ul>
+            <ul>
+              <li>HOW STRONG YOU ARE</li>
+              <li>HOW TALENTED YOU'RE ARE</li>
+              <li>YOU'RE DRIVE AND AMBITSSION</li>
+            </ul>
+             <ul>
+              <li>HOW U LOVE UR LITTLE SISTER & HOW SHE LOWKEY MADE U A GIRL DAD</li>
+              <li>YOU'RE AMAZING MUSIC TASTE</li>
+              <li>HOW SUPPORTIVE YOU ARE</li>
+            </ul>
+             <ul>
+              <li>YOU MAKE ME FEEL SAFE</li>
+              <li>HOW U ALWAYS TRY TO ACT SRS WHEN U SEE ME BUT FAIL & U INSTANTLY START SMILING</li>
+              <li>HOW YOU LOOK AT ME</li>
+            </ul>
+              <ul>
+              <li>HOW YOU NEVER GIVE UP ON ME</li>
+              <li>HOW YOU NEVER GIVE UP ON US</li>
+              <li>YK UNFORTUNATELY THERE ARE NOT ENOUGH WORDS TO GIVE YOU REASONS ON WHY I LOVE YOU</li>
+            </ul>
+          </div>
+          <div class="down-controls">
+            <button class="btn" id="prevBtn">◀ Prev</button>
+            <button class="btn" id="nextBtn">Scroll to picture ↓</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SLIDE 3 -->
+      <section class="slide" aria-label="Photo slide">
+        <div class="card pattern-card">
+          <div style="text-align:center">
+            <div class="strip">IN CASE YOU FORGOT</div>
+          </div>
+          <div class="photo-wrap">
+            <img id="photo" src="WhatsApp Image 2025-11-02 at 00.03.22_d2b4773e.jpg" alt="Your special photo" />
+          </div>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <!-- nav dots -->
+  <div class="nav-dots" id="navDots">
+    <div class="dot active" data-index="0"></div>
+    <div class="dot" data-index="1"></div>
+    <div class="dot" data-index="2"></div>
+  </div>
+
+  <!-- Link to your JS -->
+  <script src="script.js"></script>
+</body>
+</html>
